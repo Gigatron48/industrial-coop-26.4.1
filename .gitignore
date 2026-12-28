@@ -1,0 +1,4 @@
+/source-workspace/
+__pycache__/
+*.jar
+*.log
