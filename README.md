@@ -28,6 +28,14 @@ Real screenshots from the 26.4.1 beta test, not promotional mockups.
 | :---: | :---: |
 | ![Village scene](gallery/village-before.png) | ![Industrial structure by the river](gallery/industrial-structure.png) |
 
+### Industrial technology playtest
+
+| In-game reactor installation | Gameplay control interface |
+| :---: | :---: |
+| ![In-game reactor installation](gallery/reactor-overview.png) | ![Game interface](gallery/reactor-ui.png) |
+| **Machine details** | **Industrial equipment** |
+| ![Machine details](gallery/reactor-machinery.png) | ![Industrial equipment](gallery/turbine-machinery.png) |
+
 ## Beta testing status
 
 This is an experimental source release, not a feature-complete or stability-certified release. The author reports the following smoke tests with the mod in the test pack:
@@ -36,6 +44,7 @@ This is an experimental source release, not a feature-complete or stability-cert
 - Structure generation and basic world gameplay.
 - Crafting and ME autocrafting.
 - Smelting ore and moving ore/items into ordinary and modded chests.
+- In-game reactor operation (reported by the tester; not a certification of every configuration).
 
 The local development report also records a dedicated-server boot and client join, plus a small smelting/storage check. This does **not** establish remote two-PC multiplayer, long-duration stability, every machine/recipe, compatibility with existing worlds, or all optional integrations. Back up your world and use a separate test instance. Fabric is not supported by this beta.
 
@@ -70,4 +79,4 @@ Issues and contributions are welcome. Include the exact Minecraft/NeoForge/mod v
 
 ## По-русски
 
-Это неофициальная публичная бета переноса NTM NEXT на Minecraft 26.4.1 (NeoForge). По сообщению автора проверены вход в мир одному и вдвоём, генерация построек, автокрафт ME, переплавка руды и перенос предметов в обычные и модифицированные сундуки. Полный кооперативный и нагрузочный тест ещё не подтверждён. Известная визуальная ошибка: некоторые предметы одежды, шлемы и маски видны сквозь непрозрачные блоки; пример в разделе Known Issues. Исходные изменения открыты для изучения и доработки; готовый JAR пока не опубликован из-за проверки прав на сторонние ресурсы. Сборка модпака и посторонние моды не распространяются.
+Это неофициальная публичная бета переноса NTM NEXT на Minecraft 26.4.1 (NeoForge). По сообщению автора проверены вход в мир одному и вдвоём, генерация построек, автокрафт ME, переплавка руды и перенос предметов в обычные и модифицированные сундуки, а также работа игрового реактора (по сообщению тестировщика). Полный кооперативный и нагрузочный тест ещё не подтверждён. Известная визуальная ошибка: некоторые предметы одежды, шлемы и маски видны сквозь непрозрачные блоки; пример в разделе Known Issues. Исходные изменения открыты для изучения и доработки; готовый JAR пока не опубликован из-за проверки прав на сторонние ресурсы. Сборка модпака и посторонние моды не распространяются.
