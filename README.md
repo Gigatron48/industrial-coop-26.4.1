@@ -50,7 +50,7 @@ Actual Minecraft beta footage showing the in-game visual effects and changed ter
 
 ## Beta testing status
 
-This is an experimental source release, not a feature-complete or stability-certified release. The author reports the following smoke tests with the mod in the test pack:
+This is an experimental beta release, not a feature-complete or stability-certified release. The author reports the following smoke tests with the mod in the test pack:
 
 - Entering the world alone and with two players.
 - Structure generation and basic world gameplay.
@@ -73,6 +73,10 @@ The local development report also records a dedicated-server boot and client joi
 | :---: | :---: |
 | ![Armor outline in third person](gallery/armor-rendering-world.png) | ![Equipped armor inventory preview](gallery/armor-rendering-inventory.png) |
 
+## Install the public beta
+
+**Download the standalone JAR from the [release assets](https://github.com/Gigatron48/industrial-coop-26.4.1/releases/tag/v26.4.1-coop.1-beta).** Place it in the `mods` folder of an isolated Minecraft Java 26.4.1 NeoForge installation. Install the required CrankShaft client dependency from its official source. The public JAR contains silent placeholders for four music records; no other mods are bundled. Do not mix it with the original NTM NEXT JAR.
+
 ## Source and build
 
 The complete changes are in [`port-26.4.1.patch`](port-26.4.1.patch); [`MODIFIED_FILES.tsv`](MODIFIED_FILES.tsv) lists all 674 modified files. To obtain the exact corresponding source from upstream and the patch, run the following in a fresh directory with Git and Python 3.11+ installed:
@@ -82,13 +86,13 @@ python prepare-source.py ./source-workspace
 cd source-workspace/upstream
 ```
 
-Install JDK 25 and set `JAVA_HOME`. Build the NeoForge mod using `./gradlew :neoforge:jar` (Windows: `gradlew.bat :neoforge:jar`). Compilation dependencies in `compiledeps` are for building only, **not** for installation into the game. The build also resolves upstream Maven dependencies (some snapshots/optional integrations can change or disappear). The original build used a prepared local cache; running this from a clean machine has not yet been verified. A locally produced JAR can be found under `build/neoforge/libs/` if the build succeeds. The exact local beta JAR checksum is in `BUILD_SHA256.txt` for identification, not a promise of byte-identical fresh builds.
+Install JDK 25 and set `JAVA_HOME`. Build the NeoForge mod using `./gradlew :neoforge:jar` (Windows: `gradlew.bat :neoforge:jar`). Compilation dependencies in `compiledeps` are for building only, **not** for installation into the game. The build also resolves upstream Maven dependencies (some snapshots/optional integrations can change or disappear). The original build used a prepared local cache; running this from a clean machine has not yet been verified. A locally produced JAR can be found under `build/neoforge/libs/` if the build succeeds. The exact local beta JAR checksum is in `BUILD_SHA256.txt` for identification. To reproduce the public packaging variant, run `python create-public-jar.py <local-built.jar> <public-beta.jar>`. It replaces only four unverified music recordings with the included silent Ogg file; the original compiled classes and all other entries are unchanged. See `PUBLIC_BUILD_SHA256.txt` for the public binary checksum. The public audio-cleared variant passed archive and byte-comparison checks but has not been separately launched.
 
 CrankShaft 2.0.0+mc26.4.1 is required on the client: [official release](https://modrinth.com/mod/crankshaft/version/msuUKFUX). Use the same mod version on client and server, with its appropriate dependencies. Do not mix loader versions. A previous local startup required `earlyWindowControl=false` in `config/fml.toml` to work around an early-window graphics initialization issue; not every machine needs this.
 
 ## Scope and licensing
 
-This repository contains **only the mod port's source changes**, build dependency references, documentation, and inherited licensing notices. No other mods, private server/world, account data, launcher, game files, upstream logo or binaries are included. The binary is withheld pending clearance of third-party resources that are marked as Minecraft EULA content in the upstream licensing metadata. Obtain upstream material from the original project; this repository does not grant rights to it.
+This repository contains the mod port's source changes, build dependency references, documentation, and inherited licensing notices. The release includes the standalone NeoForge mod JAR; no other mods, private server/world, account data, launcher, base game or upstream logo are included. The JAR includes a small number of original upstream resources identified under Minecraft EULA in the upstream licensing metadata; those remain subject to Mojang's terms. Obtain upstream source material from the original project; this repository does not grant rights to it. Four music recordings with unverified third-party rights have been replaced by silence in the public JAR.
 
 The port is distributed under LGPL-3.0-only, with original Apache/MIT and other notices preserved where applicable. See [upstream licensing terms](UPSTREAM-README.md#licensing), [LICENSE.LESSER](LICENSE.LESSER), [LICENSES](LICENSES), [REUSE.toml](REUSE.toml), and [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES). Copyright and credit remain with the original authors and contributors. The name Industrial Co-op distinguishes this modified version from the original NTM NEXT.
 
@@ -98,4 +102,4 @@ Issues and contributions are welcome. Include the exact Minecraft/NeoForge/mod v
 
 ## По-русски
 
-Это неофициальная публичная бета переноса NTM NEXT на Minecraft 26.4.1 (NeoForge). По сообщению автора проверены вход в мир одному и вдвоём, генерация построек, автокрафт ME, переплавка руды и перенос предметов в обычные и модифицированные сундуки, а также работа игрового реактора (по сообщению тестировщика). Полный кооперативный и нагрузочный тест ещё не подтверждён. Известная визуальная ошибка: некоторые предметы одежды, шлемы и маски видны сквозь непрозрачные блоки; пример в разделе Known Issues. Исходные изменения открыты для изучения и доработки; готовый JAR пока не опубликован из-за проверки прав на сторонние ресурсы. Сборка модпака и посторонние моды не распространяются.
+Это неофициальная публичная бета переноса NTM NEXT на Minecraft 26.4.1 (NeoForge). По сообщению автора проверены вход в мир одному и вдвоём, генерация построек, автокрафт ME, переплавка руды и перенос предметов в обычные и модифицированные сундуки, а также работа игрового реактора (по сообщению тестировщика). Полный кооперативный и нагрузочный тест ещё не подтверждён. Известная визуальная ошибка: некоторые предметы одежды, шлемы и маски видны сквозь непрозрачные блоки; пример в разделе Known Issues. Исходные изменения открыты для изучения и доработки; готовый отдельный JAR доступен в релизе. В публичной копии четыре музыкальные записи заменены тишиной; остальное содержимое совпадает с локальной тестовой сборкой, но повторный запуск публичного файла ещё не проверен. Сборка модпака и посторонние моды не распространяются.

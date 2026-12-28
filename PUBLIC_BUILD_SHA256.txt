@@ -1,0 +1,1 @@
+827e56d632927c746ca0bbbfd5965035337472f59102b5c26630b6a8446f37ab  industrial-coop-26.4.1-neoforge-public-beta.jar
