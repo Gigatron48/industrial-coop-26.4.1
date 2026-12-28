@@ -28,6 +28,16 @@ Real screenshots from the 26.4.1 beta test, not promotional mockups.
 | :---: | :---: |
 | ![Village scene](gallery/village-before.png) | ![Industrial structure by the river](gallery/industrial-structure.png) |
 
+### Visual effects demo
+
+Actual Minecraft beta footage showing the in-game visual effects and changed terrain. The clip is silent and contains bright flashes.
+
+[**Download the 34-second silent gameplay video (MP4)**](https://github.com/Gigatron48/industrial-coop-26.4.1/releases/download/v26.4.1-coop.1-beta/industrial-coop-gameplay-demo.mp4)
+
+| Effects | Changed environment |
+| :---: | :---: |
+| ![In-game visual effects](gallery/effect-flash.png) | ![In-game changed terrain and sky](gallery/effect-aftermath.png) |
+
 ### Industrial technology playtest
 
 | In-game reactor installation | Gameplay control interface |
@@ -45,6 +55,7 @@ This is an experimental source release, not a feature-complete or stability-cert
 - Crafting and ME autocrafting.
 - Smelting ore and moving ore/items into ordinary and modded chests.
 - In-game reactor operation (reported by the tester; not a certification of every configuration).
+- In-game visual effects and terrain changes observed in the supplied gameplay recording.
 
 The local development report also records a dedicated-server boot and client join, plus a small smelting/storage check. This does **not** establish remote two-PC multiplayer, long-duration stability, every machine/recipe, compatibility with existing worlds, or all optional integrations. Back up your world and use a separate test instance. Fabric is not supported by this beta.
 
