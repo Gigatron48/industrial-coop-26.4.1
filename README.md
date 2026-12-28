@@ -46,6 +46,10 @@ Actual Minecraft beta footage showing the in-game visual effects and changed ter
 | **Machine details** | **Industrial equipment** |
 | ![Machine details](gallery/reactor-machinery.png) | ![Industrial equipment](gallery/turbine-machinery.png) |
 
+### Game entities
+
+![Game entities during the beta playtest](gallery/game-entities.png)
+
 ## Beta testing status
 
 This is an experimental source release, not a feature-complete or stability-certified release. The author reports the following smoke tests with the mod in the test pack:
