@@ -40,6 +40,8 @@ Actual Minecraft beta footage showing the in-game visual effects and changed ter
 
 ### Industrial technology playtest
 
+[**Download the 18-second silent reactor gameplay test (MP4)**](https://github.com/Gigatron48/industrial-coop-26.4.1/releases/download/v26.4.1-coop.1-beta/industrial-coop-reactor-demo.mp4) — in-game interaction and damage effects, not a long-duration stability test.
+
 | In-game reactor installation | Gameplay control interface |
 | :---: | :---: |
 | ![In-game reactor installation](gallery/reactor-overview.png) | ![Game interface](gallery/reactor-ui.png) |
