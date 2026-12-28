@@ -1,4 +1,17 @@
-# Industrial Co-op — 26.4.1 public beta
+<div align="center">
+
+# INDUSTRIAL CO-OP
+### Minecraft 26.4.1 · Unofficial public beta
+
+![Minecraft 26.4.1](https://img.shields.io/badge/Minecraft-26.4.1-437D35?style=for-the-badge)
+![NeoForge](https://img.shields.io/badge/NeoForge-26.4.1.7--beta-F16436?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Public_Beta-F2B84B?style=for-the-badge)
+![Source](https://img.shields.io/badge/Source-LGPL--3.0-1E7A8A?style=for-the-badge)
+
+[**Beta release**](https://github.com/Gigatron48/industrial-coop-26.4.1/releases/tag/v26.4.1-coop.1-beta) · [**Source changes**](port-26.4.1.patch) · [**Known issues**](#known-issues)
+
+</div>
+
 
 **Unofficial community port derived from [NTM NEXT](https://github.com/Warfactory-Official/ntm-next) (HBM's Nuclear Tech Mod). Not an official release or endorsed by HbmMods, Warfactory, Mojang or Microsoft.**
 
@@ -6,6 +19,14 @@
 - Port version: **26.4.1-coop.1**. Modified on **2026-12-28**.
 - Original source base: [`6eefe9ba`](https://github.com/Warfactory-Official/ntm-next/tree/6eefe9ba738b2b6d7161f1782d3757d086086c63) (NTM NEXT 1.1.0, Minecraft 26.3).
 - Local port revision: `52380a936d6ca5ba832e2e2444bf9901e1e90dbc`. The published patch was checked against the exact upstream base and reproduces the complete tracked source tree for that revision.
+
+## Gameplay gallery
+
+Real screenshots from the 26.4.1 beta test, not promotional mockups.
+
+| Village scene | Industrial structure |
+| :---: | :---: |
+| ![Village scene](gallery/village-before.png) | ![Industrial structure by the river](gallery/industrial-structure.png) |
 
 ## Beta testing status
 
@@ -17,6 +38,12 @@ This is an experimental source release, not a feature-complete or stability-cert
 - Smelting ore and moving ore/items into ordinary and modded chests.
 
 The local development report also records a dedicated-server boot and client join, plus a small smelting/storage check. This does **not** establish remote two-PC multiplayer, long-duration stability, every machine/recipe, compatibility with existing worlds, or all optional integrations. Back up your world and use a separate test instance. Fabric is not supported by this beta.
+
+## Known issues
+
+**Rendering / occlusion:** tester reports some dropped clothing, helmets and masks can appear through opaque geometry (for example, above a roof). This is a known visual defect in the current beta. The exact cause and reproducibility on other GPUs remain unverified.
+
+![Reported rendering issue](gallery/occlusion-bug.png)
 
 ## Source and build
 
@@ -43,4 +70,4 @@ Issues and contributions are welcome. Include the exact Minecraft/NeoForge/mod v
 
 ## По-русски
 
-Это неофициальная публичная бета переноса NTM NEXT на Minecraft 26.4.1 (NeoForge). По сообщению автора проверены вход в мир одному и вдвоём, генерация построек, автокрафт ME, переплавка руды и перенос предметов в обычные и модифицированные сундуки. Полный кооперативный и нагрузочный тест ещё не подтверждён. Исходные изменения открыты для изучения и доработки; готовый JAR пока не опубликован из-за проверки прав на сторонние ресурсы. Сборка модпака и посторонние моды не распространяются.
+Это неофициальная публичная бета переноса NTM NEXT на Minecraft 26.4.1 (NeoForge). По сообщению автора проверены вход в мир одному и вдвоём, генерация построек, автокрафт ME, переплавка руды и перенос предметов в обычные и модифицированные сундуки. Полный кооперативный и нагрузочный тест ещё не подтверждён. Известная визуальная ошибка: некоторые предметы одежды, шлемы и маски видны сквозь непрозрачные блоки; пример в разделе Known Issues. Исходные изменения открыты для изучения и доработки; готовый JAR пока не опубликован из-за проверки прав на сторонние ресурсы. Сборка модпака и посторонние моды не распространяются.
