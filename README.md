@@ -1,7 +1,7 @@
 <div align="center">
 
-# INDUSTRIAL CO-OP
-### Minecraft 26.4.1 · Unofficial public beta
+# Unofficial HBM / NTM NEXT port to Minecraft 26.4.1
+### Public beta · NeoForge · Industrial Co-op
 
 ![Minecraft 26.4.1](https://img.shields.io/badge/Minecraft-26.4.1-437D35?style=for-the-badge)
 ![NeoForge](https://img.shields.io/badge/NeoForge-26.4.1.7--beta-F16436?style=for-the-badge)
@@ -45,10 +45,6 @@ Actual Minecraft beta footage showing the in-game visual effects and changed ter
 | ![In-game reactor installation](gallery/reactor-overview.png) | ![Game interface](gallery/reactor-ui.png) |
 | **Machine details** | **Industrial equipment** |
 | ![Machine details](gallery/reactor-machinery.png) | ![Industrial equipment](gallery/turbine-machinery.png) |
-
-### Game entities
-
-![Game entities during the beta playtest](gallery/game-entities.png)
 
 ## Beta testing status
 
