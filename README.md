@@ -54,6 +54,12 @@ The local development report also records a dedicated-server boot and client joi
 
 ![Reported rendering issue](gallery/occlusion-bug.png)
 
+**Equipped armor rendering:** the tester reports armor is equipped but the player model shows only parts/outline of the armor, with the underlying character skin visible. The same issue is visible in the world and inventory preview. Cause not verified.
+
+| Third-person view | Inventory preview |
+| :---: | :---: |
+| ![Armor outline in third person](gallery/armor-rendering-world.png) | ![Equipped armor inventory preview](gallery/armor-rendering-inventory.png) |
+
 ## Source and build
 
 The complete changes are in [`port-26.4.1.patch`](port-26.4.1.patch); [`MODIFIED_FILES.tsv`](MODIFIED_FILES.tsv) lists all 674 modified files. To obtain the exact corresponding source from upstream and the patch, run the following in a fresh directory with Git and Python 3.11+ installed:
